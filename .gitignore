@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# SQLite database
+data/*.db
+*.sqlite
+
+# Playwright
+playwright/
+**/playwright/
+**/browser-cache/
+
+# Env files
+.env
+*.env
+
+# Docker
+*.log
+
+# VSCode
+.vscode/
